@@ -1,0 +1,9 @@
+﻿{
+  "name": "agent-s-desktop",
+  "version": "0.3.2",
+  "title": "Agent-S Desktop for Game Dev",
+  "description": "Screen capture, UI understanding, and desktop automation adapted for Godot game development workflows. Based on simular-ai/Agent-S.",
+  "author": "Adapted from Simular AI (simular-ai/Agent-S)",
+  "license": "Apache-2.0",
+  "trigger": ["screen", "screenshot", "ui", "automation", "game ui", "godot editor", "game testing", "desktop automation"]
+}
